@@ -36,5 +36,5 @@ jobs:
           DJANGO_SECRET_KEY: ci-test-secret-key
           DEBUG: "False"
           ALLOWED_HOSTS: "localhost,127.0.0.1,testserver"
-          ORS_API_KEY: ""
+          ORS_API_KEY: "ci-dummy-key"
         run: python manage.py test
