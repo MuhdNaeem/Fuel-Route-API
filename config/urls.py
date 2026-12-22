@@ -9,8 +9,10 @@ from drf_spectacular.views import (
     SpectacularRedocView,
     SpectacularSwaggerView,
 )
+from routing.views import home_ui
 
 urlpatterns = [
+    path("", home_ui, name="home"),
     path("admin/", admin.site.urls),
     # Core API endpoints
     path("api/", include("routing.urls")),
